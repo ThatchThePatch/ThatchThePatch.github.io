@@ -4,6 +4,37 @@
  */
 window.PORTFOLIO_PROJECTS = [
   {
+    slug: 'smart-helmet',
+    title: 'SMART Helmet',
+    tags: ['ESP32', 'Embedded Systems', 'Wireless', 'Hardware'],
+    image: [
+      'images/upper.gif',
+      'images/lower.gif',
+      'images/wiring.png',
+      'images/drawing.jpg',
+      'images/cad.png',
+      'images/planning.pdf'
+    ],
+    imageAlt: '3d Model',
+    overviewParagraphs: [
+      'Cyclists riding alone may be unable to contact anyone after an accident, and traditional helmets do not automatically notify others. Our three-person team set out to address this with an affordable, helmet-mounted crash detection attachment, and during this project I worked on the code and hardware of the device.',
+      'The transmitter uses an ESP32 to read a MPU6050 accelerometer over I2C and combine the x, y, and z readings into a single acceleration magnitude. When that value exceeds <strong>*15 m/s²</strong>, the ESP32 repeatedly sends an alert through an nRF24L01+ radio module to a second ESP32, which logs the data to a serial monitor. The transmitter also checks for an acknowledgment to tell whether each message was received, and a piezo buzzer plays a chime at startup.',
+      '<strong>*This 15 m/s² is a somewhat arbitrary value and further testing would need to be put into place to find a proper threshold value.</strong>',
+      'A single threshold can be triggered by a small but sharp bump. I plan to run experiments and analyze the area under the acceleration curve over a short time window to better separate crashes from normal riding.',
+      'Our design goals include keeping the housing external so the helmet’s protective structure is not modified, while considering cost, privacy, and environmental impact. We created a preliminary wiring schematic and housing design, but did not complete a physical attachment during the term. I am continuing to work on housing fit, crash detection, and emergency notification.',
+    ],
+    highlights: [
+      'Programmed an ESP32 to calculate acceleration magnitude from MPU6050 data, configured for a ±8 g range',
+      'Implemented ESP32-to-ESP32 alerts over nRF24L01+ radios using SPI, with acknowledgment checks and repeated transmission',
+      'Added startup error handling that retries radio initialization on the receiver and restarts the board if it fails',
+      'Integrated the accelerometer, radio module, and piezo buzzer with the ESP32',
+      'Collaborated on a preliminary Fusion 360 housing sized for the components and wiring',
+    ],
+    technologies: ['ESP32', 'C++', 'MPU6050', 'nRF24L01+', 'Fusion 360'],
+    year: '2026 - Work in progress',
+    githubUrl: 'none',
+  },
+  {
     slug: 'internship-simplifi',
     title: 'Internship at Simplifi',
     tags: ['Networking', 'Telecoms', 'Internship'],
