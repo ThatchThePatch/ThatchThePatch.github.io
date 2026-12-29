@@ -8,12 +8,12 @@ window.PORTFOLIO_PROJECTS = [
     title: 'SMART Helmet',
     tags: ['ESP32', 'Embedded Systems', 'Wireless', 'Hardware'],
     image: [
-      'images/upper.gif',
       'images/lower.gif',
+      'images/upper.gif',
       'images/wiring.png',
       'images/drawing.jpg',
       'images/cad.png',
-      'images/planning.pdf'
+      'images/planning.pdf',
     ],
     imageAlt: '3d Model',
     overviewParagraphs: [
